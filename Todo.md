@@ -1,5 +1,5 @@
-- id `Number`
-- title `String`
-- description `String`
-- stars `Array` of `User.email`
-- createdAt `Date`
+- **id**: `Number`
+- **title**: `String`
+- **description**: `String`
+- **stars**: `Array` of `User.email`
+- **createdAt**: `Date`
