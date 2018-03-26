@@ -1,4 +1,4 @@
-- name `String`
-- createdAt `Date`
-- email `String`
-- password `String`
+- **name**: `String`
+- **createdAt**: `Date`
+- **email**: `String`
+- **password**: `String`
