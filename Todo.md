@@ -2,3 +2,4 @@
 - title `String`
 - description `String`
 - stars `Array` of `User.email`
+- createdAt `Date`
