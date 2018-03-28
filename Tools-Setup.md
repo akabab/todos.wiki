@@ -250,7 +250,7 @@ On vas s'ajouter un script pour servir le client avec.
 ```
 
 
-<div align="center"><img src="http://editorconfig.org/logo.png" alt="EditorConfig" width="200"></div>
+<div align="center"><img src="https://panic.com/blog/wp-content/uploads/2015/02/edcon_color_transbg2.png" alt="EditorConfig" width="200"></div>
 
 ## Faire une config commune de votre éditeur avec `editorconfig`
 
