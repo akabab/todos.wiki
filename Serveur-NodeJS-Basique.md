@@ -68,4 +68,4 @@ const afterServerStart = () => console.log('listening on port 4242')
 app.listen(4242, afterServerStart)
 ```
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/VU_Rn3e7WVI" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+[![Video Youtube Lié](https://img.youtube.com/vi/VU_Rn3e7WVI/0.jpg)](https://www.youtube.com/watch?v=VU_Rn3e7WVI)
