@@ -250,4 +250,32 @@ On vas s'ajouter un script pour servir le client avec.
 ```
 
 
+<div align="center"><img src="http://editorconfig.org/logo.png" alt="EditorConfig" width="200"></div>
+
+## Faire une config commune de votre éditeur avec `editorconfig`
+
+Créé un fichier `.editorconfig` qui va contenir les preferences compatible un peu partout
+
+### `.editorconfig`
+```ini
+# top-most EditorConfig file
+root = true
+
+# Unix-style newlines with a newline ending every file
+[*]
+end_of_line = lf
+insert_final_newline = true
+
+# Indentation override for all JS under lib directory
+[*.{js,json}]
+charset = utf-8
+indent_style = space
+indent_size = 2
+trim_trailing_whitespace = true
+max_line_length = 80
+```
+
+Il faut surement que vous installez le bon plugin sur votre editeur pour que ça marche localement http://editorconfig.org/#download
+
+
 ## Fini
