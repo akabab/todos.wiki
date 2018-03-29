@@ -138,8 +138,10 @@ On créé un fichier de config `.htmllintrc`
 
 ## Ajouter travis
 
-À chaques `PR` travis va lancé les tests et verifier que votre code
+À chaques `PR` travis va lancer les tests et vérifier que votre code
 passe bien les tests et le lint
+
+![travis build](https://i0.wp.com/blog.fossasia.org/wp-content/uploads/2017/08/screenshot-github.com-2017-08-26-22-40-16.png)
 
 C'est automatique, c'est fantastique.
 
