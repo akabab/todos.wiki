@@ -1,9 +1,17 @@
-## Videos
+# Todos Wiki
+
+### Tools
+- [linting & travis](Tools-Setup)
+
+### Videos
 - [01 - Backlog](https://www.youtube.com/watch?v=zvnMiMzemqo)
 - [02 - Data Model](https://www.youtube.com/watch?v=GWVOhBupmwo)
 - [03 - Mocks](https://www.youtube.com/watch?v=cQcr7qzGya4)
 - [04 - Client / Server](https://www.youtube.com/watch?v=VU_Rn3e7WVI)
 
-## Data Models
+### Data Models
 - [User](User)
 - [Todo](Todo)
+
+### Examples
+- [basic nodeJS server](Serveur-NodeJS-Basique)
