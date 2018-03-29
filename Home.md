@@ -5,5 +5,5 @@
 - [04 - Client / Server](https://www.youtube.com/watch?v=VU_Rn3e7WVI)
 
 ## Data Models
-- [User](https://github.com/akabab/todos/wiki/User)
-- [Todo](https://github.com/akabab/todos/wiki/Todo)
+- [User](User)
+- [Todo](Todo)
