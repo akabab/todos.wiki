@@ -8,6 +8,7 @@
 - [02 - Data Model](https://www.youtube.com/watch?v=GWVOhBupmwo)
 - [03 - Mocks](https://www.youtube.com/watch?v=cQcr7qzGya4)
 - [04 - Client / Server](https://www.youtube.com/watch?v=VU_Rn3e7WVI)
+- [05 - Modules](https://www.youtube.com/watch?v=3PKNKPdtJuI)
 
 ### Data Models
 - [User](User)
