@@ -102,9 +102,10 @@ fetch('http://localhost:3247/todos')
   })
 ```
 
+## Module
+
 ![modules](https://i.imgur.com/8luncpo.jpg)
 
-### Module
 
 Maintenant on va regardé comment architecturé notre application client.
 
@@ -156,9 +157,9 @@ un fichier css à part.
 On peu etre fier de notre beau module.
 
 
-![readability](https://i.imgur.com/8OLVs03.png)
+## Un point sur la lisibilité du code
 
-### Note: Un point sur la lisibilité du code
+![readability](https://i.imgur.com/8OLVs03.png)
 
 Je me permet de revenir sur le code que je vous ai montré au dessus.
 
