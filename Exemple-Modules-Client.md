@@ -156,7 +156,7 @@ un fichier css à part.
 On peu etre fier de notre beau module.
 
 
-[readability](https://i.imgur.com/8OLVs03.png)
+![readability](https://i.imgur.com/8OLVs03.png)
 
 ### Note: Un point sur la lisibilité du code
 
