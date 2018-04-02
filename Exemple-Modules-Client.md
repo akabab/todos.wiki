@@ -102,6 +102,8 @@ fetch('http://localhost:3247/todos')
   })
 ```
 
+![modules](https://i.imgur.com/8luncpo.jpg)
+
 ### Module
 
 Maintenant on va regardé comment architecturé notre application client.
@@ -152,6 +154,9 @@ Voilà, il nous reste plus qu'a définir le style de notre classe `.todo` dans
 un fichier css à part.
 
 On peu etre fier de notre beau module.
+
+
+[readability](https://i.imgur.com/8OLVs03.png)
 
 ### Note: Un point sur la lisibilité du code
 
