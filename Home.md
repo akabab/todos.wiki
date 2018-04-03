@@ -7,6 +7,9 @@
 - 06 - Routing
 - 07 - FileSystem
 - 08 - SQL
+- 09 - Sign In (Cookie persistant)
+- 10 - Encryption (Security)
+- 11 - OAuth2
 
 ### Data Models
 - [User](Model.User)
