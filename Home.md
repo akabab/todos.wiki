@@ -1,7 +1,7 @@
 # Todos Wiki
 
 ### Tools
-- [linting & travis](Tools-Setup)
+- [linting & travis](Guide-Tools-Setup)
 
 ### Videos
 - [01 - Backlog](https://www.youtube.com/watch?v=zvnMiMzemqo)
@@ -11,8 +11,8 @@
 - [05 - Modules](https://www.youtube.com/watch?v=3PKNKPdtJuI)
 
 ### Data Models
-- [User](User)
-- [Todo](Todo)
+- [User](Model.User)
+- [Todo](Model.Todo)
 
 ### Examples
 - [nodeJS server](Exemple-Serveur-NodeJS)
