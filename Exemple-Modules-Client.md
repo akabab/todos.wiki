@@ -25,7 +25,7 @@ git checkout -b todos-list
 
 ## Généré le HTML en JS
 
-![generator](https://i.imgur.com/eJiMG5z.gif)
+![generator](https://i.imgur.com/gBXV00i.jpg)
 
 ### HTML
 On va d'abord préparé le layout sans JS
