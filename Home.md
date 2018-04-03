@@ -4,6 +4,9 @@
 - [03 - Mocks](https://www.youtube.com/watch?v=cQcr7qzGya4)
 - [04 - Client / Server](https://www.youtube.com/watch?v=VU_Rn3e7WVI)
 - [05 - Modules](https://www.youtube.com/watch?v=3PKNKPdtJuI)
+- 06 - Routing
+- 07 - FileSystem
+- 08 - SQL
 
 ### Data Models
 - [User](Model.User)
