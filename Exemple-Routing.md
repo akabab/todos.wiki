@@ -9,8 +9,62 @@ Avant de coder, vérifiez que tout est à jours et que vous travaillez sur la bo
 
 Vous savez faire je m'étale pas
 
+
+### Ajouté une route a l'API (serveur)
+
+```js
+// dans express ':id' dans la route permet de spécifié un paramètre de route
+app.get('/todos/:id', (request, response) => {
+  response.json(request.params) // on le récupère dans l'objet params
+})
+```
+
+On test notre route (avec votre outil favori: `cURL`, `fetch` ou `postman`)
+
+```sh
+curl http://localhost:3247/todos/1
+```
+
+On va vouloir l'utiliser pour trouvé que la todo qu'il faut:
+
+```js
+app.get('/todos/:id', (request, response) => {
+  // On prend le param `id` qu'on converti en nombre au passage
+  const id = Number(request.params.id) // avec la fonction Number
+
+  // On utilise la méthode `find` pour trouvé le bon élément
+  const todoFound = todos.find(todo => todo.id === id)
+
+  response.json(todoFound) // On répond avec la todo trouvé
+})
+```
+
+Si on refait notre test
+
+```sh
+curl http://localhost:3247/todos/1
+```
+On à bien notre todo
+
+### Reliez ça avec notre nouvelle page
+
+On reprend notre composant et l'utilise pour une seule todo
+
+```js
+import { createTodoElement } from './components/todo.js'
+
+fetch('http://localhost:3247/todos/1')
+  .then(response => response.json())
+  .then(todo => {
+    const todoElement = document.getElementById('todo')
+
+    todoElement.innerHTML = createTodoElement(todo)
+  })
+```
+
+
 ### Les QueryStrings
-Le routing est géré avec l'adresse de votre page.
+Parfait, il ne manque plus qu'a changé dynamiquement le fetch pour chaque todo.
 
 On utilise une `QueryString` pour rajouté des informations dans notre adresse de page.
 
@@ -87,16 +141,21 @@ Si params était un simple objet (comme c'est le cas dans express)
 L'equivalent de `params.get('id')` est `params['id']`
 et vu que 'id' est un identifiant valide on pourrais écrire `params.id`
 
-Pour convertir une string en nombre, on utilise la fonction `Number`
-
-```js
-const id = Number(stringId)
-console.log(id) // 4
-```
-
 > Plus d'infos dispo dans la doc [mdn/URLSearchParams](https://developer.mozilla.org/fr/docs/Web/API/URLSearchParams)  
 > À noté que cet objet est disponible dans nodeJS mais il faut le récupéré depuis le module `url` [node/url/class_urlsearchparams](https://nodejs.org/api/url.html#url_class_urlsearchparams)
 
+```js
+import { createTodoElement } from './components/todo.js'
 
-## Les Créé la route dans node
-### On récupère les parametres de la `queryString`
+const params = new URLSearchParams(window.location.search)
+
+fetch(`http://localhost:3247/todos/${params.get('id')}`)
+  .then(response => response.json())
+  .then(todo => {
+    const todoElement = document.getElementById('todo')
+
+    todoElement.innerHTML = createTodoElement(todo)
+  })
+```
+
+Voilà !
