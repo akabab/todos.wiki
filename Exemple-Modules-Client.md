@@ -1,27 +1,7 @@
 # Modules Client
 
-## Git
-Avant de codé, vérifiez que vous n'avez pas de changements en cours.
-```sh
-git status
-```
-
-Ensuite on s'assure de bien travailler à partir de la derniere version de dev
-
-```sh
-# On va sur la branche dev
-git checkout dev
-# On prend les dernieres modification
-git pull
-```
-
-Enfin la derniere étape avant de codé c'est de créé votre branche.
-Celle qui correspondra à ce changement
-
-```sh
-# On note le -b qui permet de créé la branche
-git checkout -b todos-list
-```
+Avant de coder, vérifiez que tout est à jours et que vous travaillez sur la bonne branche.  
+> *Voir le guide [Initier une issue](Guide-Initier-une-issue)*
 
 ## Généré le HTML en JS
 
