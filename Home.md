@@ -11,11 +11,11 @@
 - 10 - Encryption (Security)
 - 11 - OAuth2
 
-### Data Models
+### Model de donné
 - [User](Model.User)
 - [Todo](Model.Todo)
 
-### Examples
+### Exemples
 - [nodeJS server](Exemple-Serveur-NodeJS)
 - [modules client](Exemple-Modules-Client)
 
