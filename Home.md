@@ -4,8 +4,8 @@
 - [03 - Mocks](https://www.youtube.com/watch?v=cQcr7qzGya4)
 - [04 - Client / Server](https://www.youtube.com/watch?v=VU_Rn3e7WVI)
 - [05 - Modules](https://www.youtube.com/watch?v=3PKNKPdtJuI)
-- 06 - Routing (upload en cours)
-- 07 - FileSystem
+- [06 - Routing](https://www.youtube.com/watch?v=U1LuEQXMH3E)
+- [07 - FileSystem part 1](https://www.youtube.com/watch?v=2v1W-M18S7E)
 - 08 - SQL
 - 09 - Sign In (Cookie persistant)
 - 10 - Encryption (Security)
