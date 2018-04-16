@@ -132,6 +132,11 @@ app.post('/todos', (request, response) => {
 // Les middlewares, c'est ça la magie d'express, mangez-en !
 ```
 
+> middlewares existants:  
+> - [body-parser](https://www.npmjs.com/package/body-parser) (parse JSON & URLEncoded)
+> - [multer](https://www.npmjs.com/package/multer) (parse formdata/multipart)
+
+
 Il nous reste plus qu'à faire un truc plus utile avec notre donné que juste
 l'affiché dans la console, c'est la qu'intervient le filesystem.
 
@@ -154,6 +159,7 @@ app.post('/todos', (request, response, next) => {
     id: id,
     title: request.body.title,
     description: request.body.description,
+    stars: [ 'le.mikmac@gmail.com' ],
     createdAt: Date.now()
   })
 
