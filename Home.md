@@ -22,6 +22,7 @@
 - [nodeJS server](Exemple-Serveur-NodeJS)
 - [modules client](Exemple-Modules-Client)
 - [routing](Exemple-Routing)
+- [add data with POST](Exemple-Add-Data-with-POST)
 
 ### Guides
 - [linting & travis](Guide-Tools-Setup)
