@@ -9,6 +9,8 @@
 	- [Part 1: Callback](https://www.youtube.com/watch?v=2v1W-M18S7E)
 	- [Part 2: Promises](https://www.youtube.com/watch?v=-GpFL_iH6lg) 
     - [Part 3: Add data with POST](https://www.youtube.com/watch?v=CmO9YLEKWd0)
+    - [Bonus 1: Lire un dossier, en detail](https://www.youtube.com/watch?v=F2carqNru9k)
+    - [Bonus 2: Update a json file](https://www.youtube.com/watch?v=OuWUfEO0a-k)
 - 08 - SQL
 - 09 - Sign In (Cookie persistant)
 - 10 - Encryption (Security)
