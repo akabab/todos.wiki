@@ -12,6 +12,7 @@
     - [Bonus 1: Lire un dossier, en detail](https://www.youtube.com/watch?v=F2carqNru9k)
     - [Bonus 2: Update a json file](https://www.youtube.com/watch?v=OuWUfEO0a-k)
 - 08 - SQL
+	- [Part 1: SQL Schema / myql2](https://www.youtube.com/watch?v=stN4tRQn5uE)
 - 09 - Sign In (Cookie persistant)
 - 10 - Encryption (Security)
 - 11 - OAuth2
