@@ -13,6 +13,7 @@
     - [Bonus 2: Update a json file](https://www.youtube.com/watch?v=OuWUfEO0a-k)
 - 08 - SQL
 	- [Part 1: SQL Schema / myql2](https://www.youtube.com/watch?v=stN4tRQn5uE)
+	- [Part 2: CRUD avec myql2](https://www.youtube.com/watch?v=kaEdLdTLRxI)
 - 09 - Sign In (Cookie persistant)
 - 10 - Encryption (Security)
 - 11 - OAuth2
