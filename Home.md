@@ -27,6 +27,7 @@
 - [modules client](Exemple-Modules-Client)
 - [routing](Exemple-Routing)
 - [add data with POST](Exemple-Add-Data-with-POST)
+- [simple authentication demo - sources](https://github.com/akabab/demo-simple-auth)
 
 ### Guides
 - [linting & travis](Guide-Tools-Setup)
