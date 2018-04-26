@@ -4,16 +4,19 @@
 - [03 - Mocks](https://www.youtube.com/watch?v=cQcr7qzGya4)
 - [04 - Client / Server](https://www.youtube.com/watch?v=VU_Rn3e7WVI)
 - [05 - Modules](https://www.youtube.com/watch?v=3PKNKPdtJuI)
-- [06 - Routing](https://www.youtube.com/watch?v=U1LuEQXMH3E)
+- 06 - Routing
+  - [GET And POST](https://www.youtube.com/watch?v=U1LuEQXMH3E)
+  - [Bonus 1: File Upload](https://www.youtube.com/watch?v=EsQXsXwa5bg)
+  - [Bonus 2: DELETE](https://www.youtube.com/watch?v=SVAruBT80bg)
 - 07 - FileSystem
 	- [Part 1: Callback](https://www.youtube.com/watch?v=2v1W-M18S7E)
 	- [Part 2: Promises](https://www.youtube.com/watch?v=-GpFL_iH6lg) 
     - [Part 3: Add data with POST](https://www.youtube.com/watch?v=CmO9YLEKWd0)
-    - [Bonus 1: Lire un dossier, en detail](https://www.youtube.com/watch?v=F2carqNru9k)
+    - [Bonus 1: Read a directory](https://www.youtube.com/watch?v=F2carqNru9k)
     - [Bonus 2: Update a json file](https://www.youtube.com/watch?v=OuWUfEO0a-k)
 - 08 - SQL
 	- [Part 1: SQL Schema / myql2](https://www.youtube.com/watch?v=stN4tRQn5uE)
-	- [Part 2: CRUD avec myql2](https://www.youtube.com/watch?v=kaEdLdTLRxI)
+	- [Part 2: CRUD with myql2](https://www.youtube.com/watch?v=kaEdLdTLRxI)
 - 09 - Sign In (Cookie persistant)
 - 10 - Encryption (Security)
 - 11 - OAuth2
